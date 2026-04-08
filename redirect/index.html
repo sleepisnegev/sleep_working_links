@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Redirecting...</title>
+<script>
+  var target = new URLSearchParams(window.location.search).get("to");
+  if (target) {
+    window.location.href = target;
+  } else {
+    document.write("No redirect target specified.");
+  }
+</script>
+</head>
+<body>Redirecting...</body>
+</html>
